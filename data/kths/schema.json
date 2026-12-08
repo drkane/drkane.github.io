@@ -899,6 +899,18 @@
                     ],
                     "title": "Charity Number"
                 },
+                "description": {
+                    "default": null,
+                    "description": "A brief description of the entity. Focus on describing its activities and anything relevant to its purpose or function.",
+                    "examples": [
+                        "An example entity used for demonstration purposes"
+                    ],
+                    "title": "Description",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "status": {
                     "anyOf": [
                         {
@@ -1257,6 +1269,18 @@
                     ],
                     "title": "Charity Number"
                 },
+                "description": {
+                    "default": null,
+                    "description": "A brief description of the entity. Focus on describing its activities and anything relevant to its purpose or function.",
+                    "examples": [
+                        "An example entity used for demonstration purposes"
+                    ],
+                    "title": "Description",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                },
                 "status": {
                     "anyOf": [
                         {
@@ -1609,6 +1633,18 @@
                         ]
                     ],
                     "title": "Charity Number"
+                },
+                "description": {
+                    "default": null,
+                    "description": "A brief description of the entity. Focus on describing its activities and anything relevant to its purpose or function.",
+                    "examples": [
+                        "An example entity used for demonstration purposes"
+                    ],
+                    "title": "Description",
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 },
                 "status": {
                     "anyOf": [
